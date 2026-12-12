@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.arlby.com/sitemap.xml
+Sitemap: https://www.kkkg.net/sitemap.xml

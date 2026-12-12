@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="169.38081mm"
+   height="31.3808mm"
+   viewBox="0 0 169.38081 31.3808"
+   version="1.1"
+   id="svg1"
+   xml:space="preserve"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+     id="defs1" /><g
+     id="layer1"
+     transform="translate(-18.973195,-64.291496)"><rect
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.529167;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       id="rect1"
+       width="168.85165"
+       height="30.851631"
+       x="19.23778"
+       y="64.556076" /><g
+       id="layer1-8"
+       transform="matrix(0.04591941,0,0,0.04591941,24.624618,68.278245)"><rect
+         style="display:inline;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:11.5238;stroke-dasharray:none;stroke-opacity:1;paint-order:fill markers stroke"
+         id="rect1-8"
+         width="512"
+         height="512"
+         x="0"
+         y="0" /><path
+         style="display:inline;fill:#003052;fill-opacity:1;stroke-width:0;paint-order:fill markers stroke"
+         d="M 0,0 H 149.96 L 0,362.04 Z"
+         id="path8" /><path
+         style="display:inline;fill:#98103e;fill-opacity:1;stroke-width:0;paint-order:fill markers stroke"
+         d="M 512,0 H 437.28 L 212.19,512 H 512 Z"
+         id="path9" /></g><text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:18.4355px;line-height:0;font-family:'Microsoft New Tai Lue';-inkscape-font-specification:'Microsoft New Tai Lue Bold';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.276533;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       x="72.426231"
+       y="85.975792"
+       id="text2"><tspan
+         id="tspan2"
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Linux Libertine G';-inkscape-font-specification:'Linux Libertine G Italic';fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.276533"
+         x="72.426231"
+         y="85.975792">Third-k Global</tspan></text></g></svg>

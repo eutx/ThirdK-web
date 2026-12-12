@@ -2,31 +2,35 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
-    <loc>https://www.arlby.com/</loc>
+    <loc>https://www.kkkg.net/</loc>
   </url>
 
   <url>
-    <loc>https://www.arlby.com/galleries</loc>
+    <loc>https://www.kkkg.net/galleries</loc>
   </url>
 
   <url>
-    <loc>https://www.arlby.com/archives</loc>
+    <loc>https://www.kkkg.net/archives</loc>
   </url>
 
   <url>
-    <loc>https://www.arlby.com/tags</loc>
+    <loc>https://www.kkkg.net/tags</loc>
   </url>
 
   <url>
-    <loc>https://www.arlby.com/about</loc>
+    <loc>https://www.kkkg.net/categories</loc>
   </url>
 
   <url>
-    <loc>https://www.arlby.com/privacy</loc>
+    <loc>https://www.kkkg.net/tos</loc>
   </url>
 
   <url>
-    <loc>https://www.arlby.com/tos</loc>
+    <loc>https://www.kkkg.net/privacy</loc>
+  </url>
+
+  <url>
+    <loc>https://www.kkkg.net/about</loc>
   </url>
 
 </urlset>
