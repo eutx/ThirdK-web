@@ -1,8 +1,8 @@
 @font-face {
   font-family: "iconfont"; /* Project id 1445822 */
-  src: url('https://www.kkkg.net/edge/web-source-static//the.woff2') format('woff2'),
-       url('https://www.kkkg.net/edge/web-source-static//the.woff') format('woff'),
-       url('https://www.kkkg.net/edge/web-source-static//the.ttf') format('truetype');
+  src: url('https://www.kkkg.net/edge/web-source-static/the.woff2') format('woff2'),
+       url('https://www.kkkg.net/edge/web-source-static/the.woff') format('woff'),
+       url('https://www.kkkg.net/edge/web-source-static/the.ttf') format('truetype');
 }
 
 .iconfont {
